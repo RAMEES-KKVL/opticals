@@ -1,0 +1,1 @@
+import{c as o}from"./chunk-H5GQMU2H.js";import{La as i,Ta as t}from"./chunk-Q2KPEPTH.js";var s=class e{constructor(r){this.sanitizer=r}transform(r){return this.sanitizer.bypassSecurityTrustResourceUrl(r)}static \u0275fac=function(a){return new(a||e)(i(o,16))};static \u0275pipe=t({name:"safeUrl",type:e,pure:!0})};export{s as a};
